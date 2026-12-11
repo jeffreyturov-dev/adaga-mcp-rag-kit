@@ -93,3 +93,12 @@ This is not a total-cost guarantee: platform usage can be additional, and pricin
 - No paid content extraction was performed.
 - No anonymous last-run dataset was accessible: Apify returned HTTP 401 `token-not-provided`.
 - No vector search, embeddings or LLM generation is claimed.
+
+## Publication verification
+
+- GitHub: https://github.com/jeffreyturov-dev/adaga-mcp-rag-kit — visibility `PUBLIC`, default branch `main`; remote README SHA-256 matched the local file.
+- DEV article: ID 5235084, published at 2026-12-11T00:43:13Z under organization Adaga Solutions (`adagasolutions`, ID 16986).
+- Public API read-back: all 9,337 Markdown characters exactly matched the approved local source; GitHub and MCP links were present.
+- Anonymous browser read-back: article title, `Jeffrey Turov for Adaga Solutions`, and CTA `Open the toolbox` → https://adagasolutions.lu/toolbox/ were visible.
+- Organization page: https://dev.to/adagasolutions displayed one published post and header CTA `Explore the AI toolbox` → https://adagasolutions.lu/toolbox/.
+- Structured proof: `evidence/publication.json`.

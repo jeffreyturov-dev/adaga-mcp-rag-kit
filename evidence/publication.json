@@ -1,0 +1,38 @@
+{
+  "repository": {
+    "url": "https://github.com/jeffreyturov-dev/adaga-mcp-rag-kit",
+    "visibility": "PUBLIC",
+    "defaultBranch": "main",
+    "initialCommit": "4361771",
+    "remoteReadmeSha256": "55305c678382e0c07e38c3efad845baa9c380685117ddae3caf280355817247f",
+    "readmeMatchesLocal": true
+  },
+  "article": {
+    "id": 5235084,
+    "url": "https://dev.to/adagasolutions/from-mcp-tool-call-to-rag-ready-jsonl-a-zero-dependency-nodejs-quickstart-3gha",
+    "publishedAt": "2026-12-11T00:43:13Z",
+    "title": "From MCP tool call to RAG-ready JSONL: a zero-dependency Node.js quickstart",
+    "tags": ["mcp", "rag", "node", "apify"],
+    "organization": {
+      "id": 16986,
+      "name": "Adaga Solutions",
+      "username": "adagasolutions"
+    },
+    "bodyLength": 9337,
+    "exactMarkdownMatch": true,
+    "anonymousPageVerified": true,
+    "githubLinkPresent": true,
+    "mcpLinkPresent": true,
+    "cta": {
+      "text": "Open the toolbox",
+      "url": "https://adagasolutions.lu/toolbox/",
+      "verifiedOnAnonymousArticle": true
+    },
+    "organizationPage": {
+      "url": "https://dev.to/adagasolutions",
+      "postCountDisplayed": 1,
+      "headerCtaText": "Explore the AI toolbox",
+      "headerCtaUrl": "https://adagasolutions.lu/toolbox/"
+    }
+  }
+}
