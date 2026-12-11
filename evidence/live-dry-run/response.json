@@ -1,0 +1,13 @@
+{
+  "jsonrpc": "2.0",
+  "id": 3,
+  "result": {
+    "isError": false,
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"dryRun\": true,\n  \"valid\": true,\n  \"errors\": [],\n  \"tool\": \"rag_web_browser\",\n  \"actor\": \"rag-web-browser\",\n  \"upstreamCalled\": false,\n  \"authenticationRequired\": false,\n  \"receivedFields\": [\n    \"maxResults\",\n    \"outputFormat\",\n    \"urls\"\n  ],\n  \"nextStep\": \"Send an Apify Bearer token without dryRun to start one paid Actor run.\",\n  \"charges\": \"No Actor run was started. Real calls can incur custom Actor events and Apify platform usage; see the tool description and Apify pricing.\"\n}"
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+# Runtime output may contain fetched third-party content.
+output/
+evidence/*.raw.json
+.env
+.DS_Store
+node_modules/
+WORKLOG.md

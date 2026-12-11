@@ -1,0 +1,17 @@
+{
+  "name": "adaga-mcp-rag-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Zero-dependency Node.js quickstart: MCP web extraction to RAG-ready JSONL and local lexical retrieval.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node quickstart.mjs",
+    "dry-run": "node quickstart.mjs",
+    "test": "node --test test/*.test.mjs",
+    "retrieve": "node retrieve.mjs"
+  },
+  "license": "MIT"
+}

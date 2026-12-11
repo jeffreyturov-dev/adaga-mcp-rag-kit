@@ -1,0 +1,136 @@
+{
+  "initialize": {
+    "http_status": 200,
+    "body": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "result": {
+        "protocolVersion": "2025-06-18",
+        "capabilities": {
+          "tools": {
+            "listChanged": false
+          }
+        },
+        "serverInfo": {
+          "name": "adaga-solutions-toolbox",
+          "version": "1.5.0"
+        },
+        "instructions": "16 pay-per-event data APIs by Adaga Solutions (Apify travelmonitorlab). Use arguments.dryRun=true to validate without a token or upstream run. Real tools/call requires your Apify API token as \"Authorization: Bearer <APIFY_TOKEN>\" and may incur charges. Use arguments.executionMode=\"async\" to receive a run ID, then POST /mcp/runs/{runId}/cancel while the run is READY or RUNNING. Send Idempotency-Key on real calls for ten-minute best-effort duplicate protection. OAuth protected-resource metadata: https://adagasolutions.lu/.well-known/oauth-protected-resource. Prepaid token option: https://docs.apify.com/platform/integrations/x402"
+      }
+    }
+  },
+  "tool_count": 16,
+  "tool_names": [
+    "local_presence_monitor",
+    "local_presence_audit",
+    "google_maps_scraper",
+    "tiktok_scraper",
+    "instagram_scraper",
+    "youtube_scraper",
+    "linkedin_profile_scraper",
+    "rag_web_browser",
+    "api_breaking_change_radar",
+    "review_radar",
+    "review_pitch_generator",
+    "france_fuel_prices",
+    "hotel_rate_monitoring",
+    "aeo_ai_visibility_checker",
+    "ai_brand_visibility_tracker",
+    "effectproof_guard"
+  ],
+  "rag_web_browser": {
+    "name": "rag_web_browser",
+    "description": "Fetch web pages and convert them into clean LLM-ready text for RAG pipelines. Use when an agent needs readable page content from the web without HTML noise — a lightweight browser alternative for retrieval. Returns per-page cleaned text with metadata. Pricing: $0.003 per page crawled.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "query": {
+          "title": "Search query",
+          "type": "string",
+          "description": "Google search query. Top results are fetched and extracted. Example: 'best crm software 2026'",
+          "editor": "textfield",
+          "prefill": "apify actor monetization"
+        },
+        "urls": {
+          "title": "URLs to extract",
+          "type": "array",
+          "description": "Direct page URLs to extract content from (instead of searching). Example: [\"https://example.com/article\"]",
+          "editor": "json"
+        },
+        "maxResults": {
+          "title": "Max results",
+          "type": "integer",
+          "description": "Maximum number of search results / pages to process",
+          "default": 10,
+          "minimum": 1,
+          "maximum": 50
+        },
+        "outputFormat": {
+          "title": "Output format",
+          "type": "string",
+          "description": "Content format: markdown (best for LLM/RAG) or plain text",
+          "editor": "select",
+          "enum": [
+            "markdown",
+            "text"
+          ],
+          "enumTitles": [
+            "Markdown",
+            "Plain text"
+          ],
+          "default": "markdown"
+        },
+        "lang": {
+          "title": "Search language",
+          "type": "string",
+          "description": "Language code for search results (e.g. en, fr, de)",
+          "editor": "textfield",
+          "default": "en"
+        },
+        "dryRun": {
+          "type": "boolean",
+          "default": false,
+          "description": "Facade preview: true validates the arguments locally and returns an execution plan without authentication, an upstream call, an Actor event, or a paid run. Omit or set false for a real run."
+        },
+        "executionMode": {
+          "type": "string",
+          "enum": [
+            "sync",
+            "async"
+          ],
+          "default": "sync",
+          "description": "Facade execution mode. sync waits for dataset items. async starts one Apify run and returns its runId; cancel it with POST /mcp/runs/{runId}/cancel while READY or RUNNING. Charges already incurred are not refunded."
+        },
+        "dry_run": {
+          "type": "boolean",
+          "description": "Snake-case alias of dryRun. Either property set to true enables the same free local validation without a token or upstream run."
+        }
+      },
+      "required": [],
+      "additionalProperties": true
+    },
+    "annotations": {
+      "title": "Rag web browser",
+      "readOnlyHint": false,
+      "destructiveHint": false,
+      "idempotentHint": false,
+      "openWorldHint": true
+    }
+  },
+  "dry_run": {
+    "http_status": 200,
+    "body": {
+      "jsonrpc": "2.0",
+      "id": 3,
+      "result": {
+        "isError": false,
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"dryRun\": true,\n  \"valid\": true,\n  \"errors\": [],\n  \"tool\": \"rag_web_browser\",\n  \"actor\": \"rag-web-browser\",\n  \"upstreamCalled\": false,\n  \"authenticationRequired\": false,\n  \"receivedFields\": [\n    \"urls\",\n    \"maxResults\",\n    \"outputFormat\"\n  ],\n  \"nextStep\": \"Send an Apify Bearer token without dryRun to start one paid Actor run.\",\n  \"charges\": \"No Actor run was started. Real calls can incur custom Actor events and Apify platform usage; see the tool description and Apify pricing.\"\n}"
+          }
+        ]
+      }
+    }
+  }
+}
